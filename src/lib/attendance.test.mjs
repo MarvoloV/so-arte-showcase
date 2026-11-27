@@ -341,7 +341,7 @@ test("attendance shell and outcome visuals keep loading, error and success disti
     "@/lib/dal/admin": { requireAdmin: async () => ({}) },
   });
   const shell = html(await page.default({ params: Promise.resolve({ token }) }));
-  for (const expected of [/attendance-screen/, /THE EXOTIC SHOW/, /attendance-protocol/, /href="\/admin"/, /Volver al panel/, /<noscript>/]) assert.match(shell, expected);
+  for (const expected of [/attendance-screen/, /SOÑARTE SHOWCASE/, /attendance-protocol/, /href="\/admin"/, /Volver al panel/, /<noscript>/]) assert.match(shell, expected);
   const { AttendanceStatus } = load("../components/attendance/attendance-status.tsx", { "@/components/ui/button": { Button: "button" } });
   for (const [result, title, role] of [[{ outcome: "loading" }, /Registrando asistencia/, /role="status"/], [error, /No pudimos confirmar/, /role="alert"/], [recorded, /Asistencia registrada/, /role="status"/]]) {
     const output = html(React.createElement(AttendanceStatus, { result, onRetry() {} }));

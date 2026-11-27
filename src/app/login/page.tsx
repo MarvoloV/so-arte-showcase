@@ -29,7 +29,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
 
   return (
     <div className="login-screen">
-      <header className="login-header"><span className="login-brand">The Exotic Show</span><span className="login-protocol">Acceso administrativo</span></header>
+      <header className="login-header"><span className="login-brand">Soñarte Showcase</span><span className="login-protocol">Acceso administrativo</span></header>
       <div className="login-center">
         <div className="login-panel">
           <Card className="login-card">
@@ -51,7 +51,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
           </Card>
         </div>
       </div>
-      <footer className="login-footer">The Exotic Show · Acceso administrativo</footer>
+      <footer className="login-footer">Soñarte Showcase · Acceso administrativo</footer>
     </div>
   );
 }

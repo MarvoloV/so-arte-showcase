@@ -25,7 +25,7 @@ export default async function AttendancePage({ params }: { params: Promise<{ tok
   // GET/HEAD, server rendering and prefetch must never look up or record a participant.
   return (
     <section className="attendance-screen" aria-labelledby="attendance-title">
-      <header className="attendance-header">THE EXOTIC SHOW <span>Control de asistencia</span></header>
+      <header className="attendance-header">SOÑARTE SHOWCASE <span>Control de asistencia</span></header>
       <div className="attendance-content">
         <div className="attendance-heading">
           <p className="attendance-eyebrow">Control en puerta · Validación de acceso</p>
